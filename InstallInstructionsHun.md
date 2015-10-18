@@ -12,7 +12,7 @@
  2. Ez megnyit egy parancssort, ahova a "java -version" parancsot kell beírni.
  3. Ha a verziószám kisebb, mint 1.8.0_45, akkor fel kell telepíteni az újabb verziót a fentiek szerint, vagy frissíteni kell a meglévő Java-t.
 
-2. Töltsd le a .jar fájlt innen: https://github.com/gaborfeher/grantmaster/releases/tag/v0.8-beta (ez a legutolsó használatra javasolt verzió)
+2. Töltsd le a .jar fájlt innen: https://github.com/gaborfeher/grantmaster/releases/tag/v0.12-beta (ez a legutolsó használatra javasolt verzió)
 
 3. Hozz létre egy könyvtárat a programnak, pl. c:\grantmaster
 
@@ -20,7 +20,7 @@
 
 5. Ha most csak egy újabb verziót töltöttél le, akkor töröld ki az esetleges korábbi verziókat. (Az összes .jar fájlt, kivéve azt, amit most odamásoltál. Az egyéb fájlok maradhatnak.)
 
-6. A GrantMaster a .jar fájlra dupplakattintva elindítható. Opcionálisan, létrehozhatsz egy új parancsikont az asztalon: jobbklikk a .jar fájlra, aztán Küldés -> Asztal. Mielőtt ezt megteszed, érdemes lehet kitörölni a korábbi verziók parancsikonját.
+6. A GrantMaster a .jar fájlra dupplakattintva elindítható. Opcionálisan, létrehozhatsz egy új parancsikont az asztalon: jobbklikk a .jar fájlra, aztán Küldés -> Asztal. Mielőtt ezt megteszed, érdemes  kitörölni a korábbi verziók parancsikonját.
 
 ## Telepítés Linux-ra
 
