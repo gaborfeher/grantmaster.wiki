@@ -12,7 +12,7 @@
  2. Ez megnyit egy parancssort, ahova a "java -version" parancsot kell beírni.
  3. Ha a verziószám kisebb, mint 1.8.0_45, akkor fel kell telepíteni az újabb verziót a fentiek szerint, vagy frissíteni kell a meglévő Java-t.
 
-2. Töltsd le a .jar fájlt innen: https://github.com/gaborfeher/grantmaster/releases/tag/v0.13-beta (ez a legutolsó használatra javasolt verzió)
+2. Töltsd le a .jar fájlt innen: https://github.com/gaborfeher/grantmaster/releases/tag/v0.13-beta (ez a legújabb használatra javasolt verzió)
 
 3. Hozz létre egy könyvtárat a programnak, pl. c:\grantmaster
 
